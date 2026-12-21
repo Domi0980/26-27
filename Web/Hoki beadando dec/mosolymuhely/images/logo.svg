@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Mosolyműhely logó">
+  <circle cx="60" cy="60" r="56" fill="#89CFF0"/>
+  <circle cx="60" cy="60" r="56" fill="none" stroke="#FF8FB8" stroke-width="5"/>
+  <path d="M34 36c8-8 18-4 26-1 8-3 18-7 26 1 8 9 3 22-1 33-3 9-4 24-10 24-7 0-6-16-15-16s-8 16-15 16c-6 0-7-15-10-24-4-11-9-24-1-33z" fill="#fff" stroke="#2b6f94" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="50" cy="52" r="3.5" fill="#2b6f94"/><circle cx="70" cy="52" r="3.5" fill="#2b6f94"/>
+  <path d="M48 64q12 12 24 0" fill="none" stroke="#FF8FB8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M90 22l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#fff"/>
+</svg>

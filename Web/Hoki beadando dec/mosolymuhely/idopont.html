@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Időpont foglalás – Mosolyműhely Fogászat</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="idopont">
+  <header class="fejlec">
+    <a class="logo-link" href="index.html"><img class="logo" src="images/logo.svg" alt="Mosolyműhely logó"><span>Mosolyműhely</span></a>
+    <button id="menu-gomb" class="menu-gomb" aria-label="Menü">☰</button>
+    <nav id="fonav" class="fonav" aria-label="Főmenü">
+      <ul>
+        <li><a href="index.html" id="nav-index">Főoldal</a></li>
+        <li><a href="idopont.html" id="nav-idopont">Időpont foglalás</a></li>
+        <li><a href="elerhetosegek.html" id="nav-elerhetosegek">Elérhetőségek</a></li>
+        <li><a href="rolunk.html" id="nav-rolunk">Rólunk</a></li>
+        <li><a href="munkaink.html" id="nav-munkaink">Fogászati munkáink</a></li>
+      </ul>
+    </nav>
+    <button id="tema-gomb" class="tema-gomb" aria-label="Sötét mód be/ki">🌙</button>
+  </header>
+  <main>
+    <section>
+      <h1>Időpont foglalás</h1>
+      <p>Válassz egy napot a naptárban, utána egy időpontot. Hétvégén pihenünk (a fogak is).</p>
+      <div class="foglalas">
+        <div class="naptar" id="naptar">
+          <div class="naptar-fej">
+            <button id="elozo-honap" aria-label="Előző hónap">◀</button>
+            <h2 id="honap-cim">Hónap</h2>
+            <button id="kovetkezo-honap" aria-label="Következő hónap">▶</button>
+          </div>
+          <div class="napnevek"><span>H</span><span>K</span><span>Sze</span><span>Cs</span><span>P</span><span>Szo</span><span>V</span></div>
+          <div id="napok" class="napok"></div>
+        </div>
+        <div class="idok-doboz">
+          <h2 id="valasztott-nap">Válassz napot!</h2>
+          <div id="idok" class="idok"></div>
+          <form id="foglalas-urlap" class="urlap" hidden>
+            <label for="nev">Neved</label>
+            <input type="text" id="nev" required placeholder="Kovács Anna">
+            <label for="tel">Telefonszám</label>
+            <input type="tel" id="tel" required placeholder="+36 30 123 4567">
+            <button type="submit" class="gomb gomb-rozsaszin">Lefoglalom</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="lablec">
+    <p>© 2026 Mosolyműhely Fogászat · Minden fogat szeretünk </p>
+  </footer>
+  <div id="modal" class="modal" hidden>
+    <div class="modal-doboz" role="dialog" aria-modal="true" aria-labelledby="modal-cim">
+      <button id="modal-bezar" class="modal-bezar" aria-label="Bezárás">✕</button>
+      <div id="modal-tartalom"></div>
+    </div>
+  </div>
+</body>
+</html>

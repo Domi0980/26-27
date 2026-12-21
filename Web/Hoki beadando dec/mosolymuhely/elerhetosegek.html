@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elérhetőségek – Mosolyműhely Fogászat</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="elerhetosegek">
+  <header class="fejlec">
+    <a class="logo-link" href="index.html"><img class="logo" src="images/logo.svg" alt="Mosolyműhely logó"><span>Mosolyműhely</span></a>
+    <button id="menu-gomb" class="menu-gomb" aria-label="Menü">☰</button>
+    <nav id="fonav" class="fonav" aria-label="Főmenü">
+      <ul>
+        <li><a href="index.html" id="nav-index">Főoldal</a></li>
+        <li><a href="idopont.html" id="nav-idopont">Időpont foglalás</a></li>
+        <li><a href="elerhetosegek.html" id="nav-elerhetosegek">Elérhetőségek</a></li>
+        <li><a href="rolunk.html" id="nav-rolunk">Rólunk</a></li>
+        <li><a href="munkaink.html" id="nav-munkaink">Fogászati munkáink</a></li>
+      </ul>
+    </nav>
+    <button id="tema-gomb" class="tema-gomb" aria-label="Sötét mód be/ki">🌙</button>
+  </header>
+  <main>
+    <section>
+      <h1>Elérhetőségek</h1>
+      <div class="ketoszlop">
+        <address class="kartya">
+          <h2>Itt találsz minket</h2>
+          <p>3980 Sátoraljaújhely, Kossuth Lajos tér 1.</p>
+          <p> <a href="tel:+36301234567">+36 30 123 4567</a></p>
+          <p> <a href="mailto:info@mosolymuhely.hu">info@mosolymuhely.hu</a></p>
+          <h3>Nyitvatartás</h3>
+          <p>Hétfő–Péntek: 8:00–16:00<br>Hétvégén: zárva</p>
+        </address>
+        <iframe class="terkep" title="Térkép" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=21.63%2C48.38%2C21.68%2C48.41&amp;layer=mapnik&amp;marker=48.3948%2C21.6545"></iframe>
+      </div>
+    </section>
+  </main>
+  <footer class="lablec">
+    <p>© 2026 Mosolyműhely Fogászat · Minden fogat szeretünk </p>
+  </footer>
+  <div id="modal" class="modal" hidden>
+    <div class="modal-doboz" role="dialog" aria-modal="true" aria-labelledby="modal-cim">
+      <button id="modal-bezar" class="modal-bezar" aria-label="Bezárás">✕</button>
+      <div id="modal-tartalom"></div>
+    </div>
+  </div>
+</body>
+</html>

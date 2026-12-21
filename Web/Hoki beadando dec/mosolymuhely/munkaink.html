@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fogászati munkáink – Mosolyműhely Fogászat</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="munkaink">
+  <header class="fejlec">
+    <a class="logo-link" href="index.html"><img class="logo" src="images/logo.svg" alt="Mosolyműhely logó"><span>Mosolyműhely</span></a>
+    <button id="menu-gomb" class="menu-gomb" aria-label="Menü">☰</button>
+    <nav id="fonav" class="fonav" aria-label="Főmenü">
+      <ul>
+        <li><a href="index.html" id="nav-index">Főoldal</a></li>
+        <li><a href="idopont.html" id="nav-idopont">Időpont foglalás</a></li>
+        <li><a href="elerhetosegek.html" id="nav-elerhetosegek">Elérhetőségek</a></li>
+        <li><a href="rolunk.html" id="nav-rolunk">Rólunk</a></li>
+        <li><a href="munkaink.html" id="nav-munkaink">Fogászati munkáink</a></li>
+      </ul>
+    </nav>
+    <button id="tema-gomb" class="tema-gomb" aria-label="Sötét mód be/ki">🌙</button>
+  </header>
+  <main>
+    <section>
+      <h1>Fogászati munkáink</h1>
+      <p>Kattints egy kártyára, és felugró ablakban elmondjuk a részleteket.</p>
+      <div class="kartya-racs">
+        <article class="kartya kattinthato" data-cim="Tömés" data-szoveg="Üvegionomer és kompozit tömések. Egy alkalom, helyi érzéstelenítés, kb. 30–45 perc. Utána pár óráig ne harapj kemény dolgot.">
+          <h2> Tömés</h2><p>Lyuk helyett szép, sima fog.</p><span class="tobb">Részletek →</span></article>
+        <article class="kartya kattinthato" data-cim="Korona" data-szoveg="Kerámia és cirkónium koronák. Két alkalom: lenyomatvétel, majd a végleges korona felhelyezése. A korona akár 10–15 évig is kitart.">
+          <h2> Korona</h2><p>Védi a sérült fogat, és jól is néz ki.</p><span class="tobb">Részletek →</span></article>
+        <article class="kartya kattinthato" data-cim="Implantátum" data-szoveg="Titán implantátum a hiányzó fog helyére. Beültetés után néhány hónap gyógyulás, majd jön a korona. Előtte ingyenes konzultáció.">
+          <h2> Implantátum</h2><p>Tartós megoldás hiányzó fogra.</p><span class="tobb">Részletek →</span></article>
+      </div>
+    </section>
+  </main>
+  <footer class="lablec">
+    <p>© 2026 Mosolyműhely Fogászat · Minden fogat szeretünk </p>
+  </footer>
+  <div id="modal" class="modal" hidden>
+    <div class="modal-doboz" role="dialog" aria-modal="true" aria-labelledby="modal-cim">
+      <button id="modal-bezar" class="modal-bezar" aria-label="Bezárás">✕</button>
+      <div id="modal-tartalom"></div>
+    </div>
+  </div>
+</body>
+</html>

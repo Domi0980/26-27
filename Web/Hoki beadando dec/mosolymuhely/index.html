@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Főoldal – Mosolyműhely Fogászat</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="index">
+  <header class="fejlec">
+    <a class="logo-link" href="index.html"><img class="logo" src="images/logo.svg" alt="Mosolyműhely logó"><span>Mosolyműhely</span></a>
+    <button id="menu-gomb" class="menu-gomb" aria-label="Menü">☰</button>
+    <nav id="fonav" class="fonav" aria-label="Főmenü">
+      <ul>
+        <li><a href="index.html" id="nav-index">Főoldal</a></li>
+        <li><a href="idopont.html" id="nav-idopont">Időpont foglalás</a></li>
+        <li><a href="elerhetosegek.html" id="nav-elerhetosegek">Elérhetőségek</a></li>
+        <li><a href="rolunk.html" id="nav-rolunk">Rólunk</a></li>
+        <li><a href="munkaink.html" id="nav-munkaink">Fogászati munkáink</a></li>
+      </ul>
+    </nav>
+    <button id="tema-gomb" class="tema-gomb" aria-label="Sötét mód be/ki">🌙</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-szoveg">
+        <h1>Mosolyműhely <span class="kiemel">Fogászat</span></h1>
+        <p>Fájdalommentes kezelés, kedves csapat, babakék hangulat. Nálunk a fogaid jó kezekben vannak (kék gumikesztyűben).</p>
+        <a class="gomb" href="idopont.html">Időpontot kérek</a>
+        <button class="gomb gomb-rozsaszin" id="vicc-gomb">Nyomd meg, ha félsz </button>
+      </div>
+      <img class="hero-kep" src="images/logo.svg" alt="Mosolygó fog logó">
+    </section>
+
+    <section class="szolgaltatasok">
+      <h2>Miben segítünk?</h2>
+      <div class="kartya-racs">
+        <article class="kartya"><h3> Tömés</h3><p>Lyuk a fogban? Betömjük, és a lyuk elfelejti, hogy valaha ott volt.</p></article>
+        <article class="kartya"><h3> Korona</h3><p>Minden fog megérdemel egy koronát. Nálunk te is királyként érzed magad.</p></article>
+        <article class="kartya"><h3> Implantátum</h3><p>Hiányzó fog? Pótoljuk, hogy újra bátran harapj.</p></article>
+      </div>
+    </section>
+
+    <section class="promo">
+      <figure>
+        <img id="promo-kep" class="promo-kep" src="images/fogorvos.png" alt="Fogorvosi köpenyes fiatalember a rendelői székben, kék kesztyűben">
+        <figcaption>Kattintasra nagyobb lesz </figcaption>
+      </figure>
+      <div class="promo-szoveg">
+        <h2>Nem tudsz betömni egy fogat? </h2>
+        <p><strong>Mi igen!</strong> Nálunk nincs „majd talán”. Ha lyuk van, tömés lesz. Ha kérdésed van, kérdezd bátran.</p>
+        <p class="akcio"> Első vizsgálat: <strong>ingyenes</strong>, plusz kapsz egy rágógumi-rózsaszín fogkefét!</p>
+        <a class="gomb gomb-rozsaszin" href="idopont.html">Foglalok most</a>
+      </div>
+    </section>
+  </main>
+  <footer class="lablec">
+    <p>© 2026 Mosolyműhely Fogászat · Minden fogat szeretünk </p>
+  </footer>
+  <div id="modal" class="modal" hidden>
+    <div class="modal-doboz" role="dialog" aria-modal="true" aria-labelledby="modal-cim">
+      <button id="modal-bezar" class="modal-bezar" aria-label="Bezárás">✕</button>
+      <div id="modal-tartalom"></div>
+    </div>
+  </div>
+</body>
+</html>

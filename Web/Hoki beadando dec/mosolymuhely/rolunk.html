@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rólunk – Mosolyműhely Fogászat</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="rolunk">
+  <header class="fejlec">
+    <a class="logo-link" href="index.html"><img class="logo" src="images/logo.svg" alt="Mosolyműhely logó"><span>Mosolyműhely</span></a>
+    <button id="menu-gomb" class="menu-gomb" aria-label="Menü">☰</button>
+    <nav id="fonav" class="fonav" aria-label="Főmenü">
+      <ul>
+        <li><a href="index.html" id="nav-index">Főoldal</a></li>
+        <li><a href="idopont.html" id="nav-idopont">Időpont foglalás</a></li>
+        <li><a href="elerhetosegek.html" id="nav-elerhetosegek">Elérhetőségek</a></li>
+        <li><a href="rolunk.html" id="nav-rolunk">Rólunk</a></li>
+        <li><a href="munkaink.html" id="nav-munkaink">Fogászati munkáink</a></li>
+      </ul>
+    </nav>
+    <button id="tema-gomb" class="tema-gomb" aria-label="Sötét mód be/ki">🌙</button>
+  </header>
+  <main>
+    <section>
+      <h1>Rólunk</h1>
+      <p class="nagy">2014 óta mosolygunk együtt a pácienseinkkel. Több mint 10 év, több ezer tömés, nulla sértődött fog.</p>
+      <div class="kartya-racs">
+        <article class="kartya"><h3> 2014</h3><p>Megnyitottuk a rendelőt egy székkel és sok lelkesedéssel.</p></article>
+        <article class="kartya"><h3> 5000+</h3><p>Ennyi mosolyt tettünk rendbe az évek alatt.</p></article>
+        <article class="kartya"><h3> 3 fős csapat</h3><p>Fogorvos, asszisztens és egy nagyon nyugodt várószoba.</p></article>
+      </div>
+      <h2>Hitvallásunk</h2>
+      <p>Nem fájhat. Ha mégis, szóljatok, és álljunk meg. A babakék a nyugalom színe, a rózsaszín pedig a rágógumié, mert a végén mindenki jutalmat érdemel.</p>
+    </section>
+  </main>
+  <footer class="lablec">
+    <p>© 2026 Mosolyműhely Fogászat · Minden fogat szeretünk </p>
+  </footer>
+  <div id="modal" class="modal" hidden>
+    <div class="modal-doboz" role="dialog" aria-modal="true" aria-labelledby="modal-cim">
+      <button id="modal-bezar" class="modal-bezar" aria-label="Bezárás">✕</button>
+      <div id="modal-tartalom"></div>
+    </div>
+  </div>
+</body>
+</html>
